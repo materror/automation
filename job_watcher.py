@@ -6,9 +6,12 @@ import os
 import re
 import smtplib
 import time
+import random
 from dataclasses import dataclass, asdict
+from datetime import datetime, timezone
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Iterable
 from urllib.parse import quote_plus
@@ -137,14 +140,56 @@ def matches_location(location: str, full_text: str) -> bool:
     return any(re.search(pat, combined) for pat in LOCATION_ALLOW_PATTERNS)
 
 
-def fetch_html(url: str, timeout: int = 20) -> str | None:
-    try:
-        resp = requests.get(url, headers=HEADERS, timeout=timeout)
-        resp.raise_for_status()
-        return resp.text
-    except requests.RequestException as exc:
-        print(f"[WARN] Failed fetching {url}: {exc}")
+def parse_retry_after(header_value: str) -> float | None:
+    """Parses Retry-After header value which can be seconds (e.g. '30') or an HTTP-date."""
+    if not header_value:
         return None
+    header_value = header_value.strip()
+    if header_value.isdigit():
+        return float(header_value)
+    try:
+        target_dt = parsedate_to_datetime(header_value)
+        now = datetime.now(timezone.utc)
+        delta = (target_dt - now).total_seconds()
+        return max(0.0, delta)
+    except Exception:
+        return None
+
+
+def fetch_html(url: str, timeout: int = 20, max_retries: int = 3) -> str | None:
+    for attempt in range(max_retries + 1):
+        try:
+            resp = requests.get(url, headers=HEADERS, timeout=timeout)
+            
+            if resp.status_code == 429:
+                if attempt < max_retries:
+                    retry_after = (
+                        resp.headers.get("Retry-After")
+                        or resp.headers.get("retry-after")
+                        or resp.headers.get("X-RateLimit-Reset")
+                    )
+                    parsed_wait = parse_retry_after(retry_after) if retry_after else None
+                    
+                    if parsed_wait is not None:
+                        sleep_time = parsed_wait + random.uniform(0.5, 2.5)
+                        print(f"[INFO] 429 Rate limited on {url}. Server requested Retry-After: {retry_after}. Sleeping {sleep_time:.2f}s (Attempt {attempt + 1}/{max_retries})")
+                    else:
+                        sleep_time = (15 * (2**attempt)) + random.uniform(1.0, 4.0)
+                        print(f"[WARN] 429 Rate limited on {url} (no Retry-After header). Backing off for {sleep_time:.2f}s (Attempt {attempt + 1}/{max_retries})")
+                    
+                    time.sleep(sleep_time)
+                    continue
+
+            resp.raise_for_status()
+            return resp.text
+
+        except requests.RequestException as exc:
+            if attempt < max_retries and getattr(exc.response, "status_code", None) == 429:
+                continue
+            print(f"[WARN] Failed fetching {url}: {exc}")
+            return None
+
+    return None
 
 
 def scrape_cv_lv() -> list[JobListing]:
@@ -287,7 +332,7 @@ def scrape_linkedin_public() -> list[JobListing]:
                         url=job_url,
                     )
                 )
-        time.sleep(2.0)
+        time.sleep(random.uniform(4.0, 7.0))
 
     return jobs
 
