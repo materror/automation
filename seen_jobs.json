@@ -342,5 +342,53 @@
     "location": "Riga, Riga, Latvia",
     "url": "https://lv.linkedin.com/jobs/view/java-developer-at-ubiquiti-inc-4395239462",
     "salary": ""
+  },
+  "f72f133c5aa1416e": {
+    "source": "CV.lv",
+    "title": "QA Automation Engineer (Python)",
+    "company": "",
+    "location": "Rīga / Remote / Hybrid",
+    "url": "https://www.cv.lv/vacancy/1690326/ubiquiti-latvia-sia/qa-automation-engineer-python",
+    "salary": ""
+  },
+  "0568e10c03eec6dc": {
+    "source": "CV.lv",
+    "title": "QA Automation Engineer (JavaScript)",
+    "company": "",
+    "location": "Rīga / Remote / Hybrid",
+    "url": "https://www.cv.lv/vacancy/1690325/ubiquiti-latvia-sia/qa-automation-engineer-javascript",
+    "salary": ""
+  },
+  "0d82a4a3e7862d7a": {
+    "source": "CV.lv",
+    "title": "Senior Site Reliability Engineer / DevOps",
+    "company": "",
+    "location": "Rīga / Remote / Hybrid",
+    "url": "https://www.cv.lv/vacancy/1690324/ubiquiti-latvia-sia/senior-site-reliability-engineer-devops",
+    "salary": ""
+  },
+  "f6c92d755a77df23": {
+    "source": "CV.lv",
+    "title": "Senior Data Scientist",
+    "company": "",
+    "location": "Rīga / Remote / Hybrid",
+    "url": "https://www.cv.lv/vacancy/1669550/cv-online-recruitment/senior-data-scientist",
+    "salary": ""
+  },
+  "cb6cd1b33631f779": {
+    "source": "CV.lv",
+    "title": "Vecākais/-ā IS programmētājs/-a (full stack)",
+    "company": "",
+    "location": "Rīga / Remote / Hybrid",
+    "url": "https://www.cv.lv/vacancy/1685520/latvijas-dzelzcels-vas/vecakais-a-is-programmetajs-a-full-stack",
+    "salary": ""
+  },
+  "08882ac1d577f56e": {
+    "source": "LinkedIn",
+    "title": "AI Infrastructure & Platform Operations Engineer (remote in the EU)",
+    "company": "Mirantis",
+    "location": "Riga, Riga, Latvia",
+    "url": "https://lv.linkedin.com/jobs/view/ai-infrastructure-platform-operations-engineer-remote-in-the-eu-at-mirantis-4494181676",
+    "salary": ""
   }
 }
