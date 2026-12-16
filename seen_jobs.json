@@ -574,5 +574,61 @@
     "location": "Rīga / Remote / Hybrid",
     "url": "https://www.cv.lv/vacancy/1689868/as-mapon/senior-data-engineer",
     "salary": ""
+  },
+  "f2c4e821c9f28cc9": {
+    "source": "CV.lv",
+    "title": "Senior Data Engineer - Data Solutions",
+    "company": "",
+    "location": "Rīga / Remote / Hybrid",
+    "url": "https://www.cv.lv/vacancy/1692289/cv-online-recruitment/senior-data-engineer-data-solutions",
+    "salary": ""
+  },
+  "e4151561a874fce7": {
+    "source": "LinkedIn",
+    "title": "Forward Deployed AI Engineer",
+    "company": "NestAI",
+    "location": "Riga, Latvia",
+    "url": "https://lv.linkedin.com/jobs/view/forward-deployed-ai-engineer-at-nestai-4502140335",
+    "salary": ""
+  },
+  "537e1f1012d4750b": {
+    "source": "LinkedIn",
+    "title": "Legal AI & Automation Engineer",
+    "company": "Sorainen",
+    "location": "Riga, Riga, Latvia",
+    "url": "https://lv.linkedin.com/jobs/view/legal-ai-automation-engineer-at-sorainen-4501162120",
+    "salary": ""
+  },
+  "dccfcc830ee9085f": {
+    "source": "LinkedIn",
+    "title": "Senior Backend Engineer (Python & Kafka) - Remote Work",
+    "company": "BairesDev",
+    "location": "Riga, Latvia",
+    "url": "https://lv.linkedin.com/jobs/view/senior-backend-engineer-python-kafka-remote-work-at-bairesdev-4502169845",
+    "salary": ""
+  },
+  "6bb7610a0b1befba": {
+    "source": "LinkedIn",
+    "title": "Backend Engineer (Python & Kafka) - Remote Work",
+    "company": "BairesDev",
+    "location": "Riga, Latvia",
+    "url": "https://lv.linkedin.com/jobs/view/backend-engineer-python-kafka-remote-work-at-bairesdev-4502177766",
+    "salary": ""
+  },
+  "041478cbc3ed756e": {
+    "source": "LinkedIn",
+    "title": "Forward Deployed Full Stack Engineer",
+    "company": "NestAI",
+    "location": "Riga, Latvia",
+    "url": "https://lv.linkedin.com/jobs/view/forward-deployed-full-stack-engineer-at-nestai-4502129774",
+    "salary": ""
+  },
+  "007c73d7f7f445f9": {
+    "source": "LinkedIn",
+    "title": "Senior Full Stack Engineer (React & Python) - Remote Work",
+    "company": "BairesDev",
+    "location": "Riga, Latvia",
+    "url": "https://lv.linkedin.com/jobs/view/senior-full-stack-engineer-react-python-remote-work-at-bairesdev-4502193162",
+    "salary": ""
   }
 }
