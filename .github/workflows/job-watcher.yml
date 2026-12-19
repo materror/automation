@@ -29,12 +29,24 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
         run: uv run --with requests --with beautifulsoup4 python job_watcher.py
 
-      - name: Commit updated seen_jobs.json
+      - name: Run EIS procurement watcher (architect)
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          ARCHITECT_EMAIL: ${{ secrets.ARCHITECT_EMAIL }}
+        run: uv run --with requests --with beautifulsoup4 --with tzdata python eis_watcher.py
+
+      - name: Commit updated state files
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add seen_jobs.json
+          git add seen_jobs.json seen_procurements.json
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update seen jobs"
+            git commit -m "chore: update seen jobs and procurements"
             git push
           fi
