@@ -1250,5 +1250,29 @@
     "meeting_date": "",
     "iub_link": "",
     "first_seen": "2026-12-19 20:30"
+  },
+  "188167": {
+    "id": 188167,
+    "title": "METU KONKURSS \"Rīgas Centrāltirgus arhitektūras un dizaina koncepta izstrāde\"",
+    "organization": "\"Rīgas nami\", SIA",
+    "organization_reg_no": "40003109638",
+    "identification_number": "RN 2026/ 2",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188167",
+    "published": "2026-12-19",
+    "deadline": "2027-03-25 16:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Arhitektūra",
+      "Metu konkurss"
+    ],
+    "cpv_main": "71420000-8 Ainavu arhitektūras pakalpojumi",
+    "place": "Skatīt nolikumā, LV1050",
+    "procedure": "Metu konkurss",
+    "object_type": "",
+    "contract_duration": "",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/5e2b01bd-8c03-48e0-8e4b-2895b6c0e838",
+    "first_seen": "2026-12-20 00:56"
   }
 }
