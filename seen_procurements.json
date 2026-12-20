@@ -1274,5 +1274,50 @@
     "meeting_date": "",
     "iub_link": "https://eformsb.pvs.iub.gov.lv/show/5e2b01bd-8c03-48e0-8e4b-2895b6c0e838",
     "first_seen": "2026-12-20 00:56"
+  },
+  "188125": {
+    "id": 188125,
+    "title": "Jelgavas valstspilsētas pašvaldības ēku Mātera ielā 44, P. O.Kalpaka ielā 9,Tērvetes ielā 6, Pasta ielā 44, Jelgavā telpu pielāgošana civilās aizsardzības mērķiem – dokumentācijas izstrāde un būvdarbi",
+    "organization": "Jelgavas valstspilsētas pašvaldība",
+    "organization_reg_no": "40900039904",
+    "identification_number": "JVP 2026/149/AK",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188125",
+    "published": "2026-12-20",
+    "deadline": "2027-01-20 09:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "45000000-7 Celtniecības darbi.",
+    "place": "Jelgava -, -",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Būvdarbi",
+    "contract_duration": "6 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/039131f0-cb50-4ed2-b468-571b72e33224",
+    "first_seen": "2026-12-20 16:19"
+  },
+  "188174": {
+    "id": 188174,
+    "title": "Sat. drošības un mierināšanas pasākumu uz reģionāliem a/c P125 Talsi – Dundaga – Mazirbe no 32,85 km līdz 34,6 km un P77 Ventspils – Dundaga, 56,172km (Dundaga) būvprojekta izstrāde un autoruzraudzība",
+    "organization": "\"Latvijas Valsts ceļi\" VSIA",
+    "organization_reg_no": "40003344207",
+    "identification_number": "LVC 2026/100/AC",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188174",
+    "published": "2026-12-20",
+    "deadline": "2027-01-20 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Būvprojekta izstrāde"
+    ],
+    "cpv_main": "71320000-7 Inženiertehniskās projektēšanas pakalpojumi",
+    "place": "-, -",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "330 Dienas",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/7b15cc09-0c1d-4c4b-ad0b-8ad60c047e88",
+    "first_seen": "2026-12-20 16:19"
   }
 }
