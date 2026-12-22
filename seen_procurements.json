@@ -1364,5 +1364,117 @@
     "meeting_date": "",
     "iub_link": "",
     "first_seen": "2026-12-22 04:03"
+  },
+  "187962": {
+    "id": 187962,
+    "title": "Gaujas un Dadzīšu ielas pārbūves būvprojektu izstrāde, Ādažu novadā",
+    "organization": "Ādažu novada pašvaldības aģentūra \"Carnikavas Komunālserviss\"",
+    "organization_reg_no": "90001691745",
+    "identification_number": "PA “Carnikavas komunālserviss” 2026/65",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/187962",
+    "published": "2026-12-22",
+    "deadline": "2027-01-07 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "71320000-7 Inženiertehniskās projektēšanas pakalpojumi",
+    "place": "Ādažu novads, Ādaži ., 2164",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "9 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/aff02e1f-21c9-4f88-9db0-b33dd3d88fa7",
+    "first_seen": "2026-12-22 21:07"
+  },
+  "187184": {
+    "id": 187184,
+    "title": "Apvienotā projektēšana un būvdarbi esošo moduļu pārvietošanai uz RSU sporta bāzi",
+    "organization": "Rīgas Stradiņa universitāte",
+    "organization_reg_no": "90000013771",
+    "identification_number": "RSU 2026/210/AK",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/187184",
+    "published": "2026-12-22",
+    "deadline": "2027-01-15 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Projektēšana"
+    ],
+    "cpv_main": "45000000-7 Celtniecības darbi.",
+    "place": "Dzirciema 16 un 20, Rīga un RSU Sporta bāze Taurene, Cēsu novads, LV-0000",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Būvdarbi",
+    "contract_duration": "357 Dienas",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/f4059210-1f25-4133-be58-95d80c263f4e",
+    "first_seen": "2026-12-22 21:07"
+  },
+  "187527": {
+    "id": 187527,
+    "title": "Būvprojekta izstrāde un autoruzraudzība brīvprātīgo ugunsdzēsēju depo ēkas būvdarbiem Dikļos, Dikļu pagastā, Valmieras novadā",
+    "organization": "Valmieras novada pašvaldība",
+    "organization_reg_no": "90000043403",
+    "identification_number": "VNP 2026/143AK",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/187527",
+    "published": "2026-12-22",
+    "deadline": "2027-01-25 09:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Būvprojekta izstrāde"
+    ],
+    "cpv_main": "71240000-2 Arhitektūras, inženiertehniskie un plānošanas pakalpojumi",
+    "place": "Valmieras novads, Dikļu pagasts, Dikļi -, -",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "7 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/803ff601-f9b1-486c-b1af-b839f3fb257e",
+    "first_seen": "2026-12-22 21:07"
+  },
+  "188390": {
+    "id": 188390,
+    "title": "Jelgavas valstspilsētas pašvaldības ēku Pulkveža Brieža ielā 23A, Meiju ceļā 31 un Ganību ielā 66, Jelgavā telpu pielāgošana civilās aizsardzības mērķiem – dokumentācijas izstrāde un būvdarbi",
+    "organization": "Jelgavas valstspilsētas pašvaldība",
+    "organization_reg_no": "40900039904",
+    "identification_number": "JVP 2026/159/AK/apspriede",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188390",
+    "published": "2026-12-22",
+    "deadline": "",
+    "is_publication_only": true,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "45000000-7 Celtniecības darbi.",
+    "place": "Jelgava, LV-3001",
+    "procedure": "Apspriede ar piegādātājiem",
+    "object_type": "Būvdarbi",
+    "contract_duration": "6 Mēneši",
+    "meeting_date": "",
+    "iub_link": "",
+    "first_seen": "2026-12-22 21:07"
+  },
+  "188387": {
+    "id": 188387,
+    "title": "Paskaidrojuma raksta izstrāde un autoruzraudzība Stāķu pamatskolas dizaina un tehnoloģiju kabineta izveidošanai",
+    "organization": "Gulbenes novada pašvaldība",
+    "organization_reg_no": "90009116327",
+    "identification_number": "GNP 2026/120A",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188387",
+    "published": "2026-12-22",
+    "deadline": "",
+    "is_publication_only": true,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "71320000-7 Inženiertehniskās projektēšanas pakalpojumi",
+    "place": "Gulbenes nov., Stradu pag., Stāķi Stāķi 7A-1, LV-4417",
+    "procedure": "Apspriede ar piegādātājiem",
+    "object_type": "Pakalpojums",
+    "contract_duration": "3 Mēneši",
+    "meeting_date": "",
+    "iub_link": "",
+    "first_seen": "2026-12-22 21:07"
   }
 }
