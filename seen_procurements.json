@@ -1319,5 +1319,50 @@
     "meeting_date": "",
     "iub_link": "https://eformsb.pvs.iub.gov.lv/show/7b15cc09-0c1d-4c4b-ad0b-8ad60c047e88",
     "first_seen": "2026-12-20 16:19"
+  },
+  "188336": {
+    "id": 188336,
+    "title": "Specializēto moduļu konteineru uzstādīšana",
+    "organization": "\"Rīgas satiksme\" RP SIA",
+    "organization_reg_no": "40003619950",
+    "identification_number": "RS 2026/87",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188336",
+    "published": "2026-12-21",
+    "deadline": "2027-01-19 11:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "44211100-3 Modulāras un pārvietojamas konstrukcijas",
+    "place": "Visā Latvijas Republikas teritorijā",
+    "procedure": "Neregulēts iepirkums",
+    "object_type": "Būvdarbi",
+    "contract_duration": "6 Mēneši",
+    "meeting_date": "",
+    "iub_link": "",
+    "first_seen": "2026-12-22 04:03"
+  },
+  "188333": {
+    "id": 188333,
+    "title": "Būvprojekta izstrāde siltumtīklu pārbūvei projekta „Maģistrālas nozīmes veloinfrastruktūras izveide maršrutā Brasa–Sarkandaugava–Mīlgrāvis” īstenošanai",
+    "organization": "RD iestāde: Rīgas valstspilsētas pašvaldības Ārtelpas un mobilitātes departaments. RD iestādes kods: 213",
+    "organization_reg_no": "90011524360",
+    "identification_number": "AMD 2026/ 80",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188333",
+    "published": "2026-12-21",
+    "deadline": "",
+    "is_publication_only": true,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Būvprojekta izstrāde"
+    ],
+    "cpv_main": "71322000-1 Inženiertehniskās projektēšanas pakalpojumi inženiertehniskajām būvēm",
+    "place": "Rīga Rīga, LV-1050",
+    "procedure": "Apspriede ar piegādātājiem",
+    "object_type": "Pakalpojums",
+    "contract_duration": "",
+    "meeting_date": "",
+    "iub_link": "",
+    "first_seen": "2026-12-22 04:03"
   }
 }
