@@ -1543,5 +1543,71 @@
     "meeting_date": "",
     "iub_link": "https://eformsb.pvs.iub.gov.lv/show/3e218eb3-b1e8-46e4-aca1-b9002505ca70",
     "first_seen": "2026-12-23 13:22"
+  },
+  "188559": {
+    "id": 188559,
+    "title": "SIA “RĒZEKNES SLIMNĪCA” objektu atjaunošana/pārbūve",
+    "organization": "\"RĒZEKNES SLIMNĪCA\" SIA",
+    "organization_reg_no": "40003223971",
+    "identification_number": "RS 2026/48",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188559",
+    "published": "2026-12-23",
+    "deadline": "2027-01-06 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "71221000-3 Ēku arhitektūras pakalpojumi",
+    "place": "Rēzekne, 18.novembra iela 41 (LV005, LATVIJA), LV-4601",
+    "procedure": "Sarunu procedūra",
+    "object_type": "Pakalpojums",
+    "contract_duration": "18 Mēneši",
+    "meeting_date": "",
+    "iub_link": "",
+    "first_seen": "2026-12-23 20:57"
+  },
+  "188554": {
+    "id": 188554,
+    "title": "“Vecrīgas publiskās ārtelpas attīstības 1. kārta”",
+    "organization": "RD iestāde: Rīgas valstspilsētas pašvaldības Centrālās administrācijas Iepirkumu pārvalde. RD iestādes kods: 1514",
+    "organization_reg_no": "90011524360",
+    "identification_number": "CAIP 2026/121 AP",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188554",
+    "published": "2026-12-23",
+    "deadline": "2027-01-12 23:59",
+    "is_publication_only": true,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "45000000-7 Celtniecības darbi.",
+    "place": "RĪGA, LV1539",
+    "procedure": "Apspriede ar piegādātājiem",
+    "object_type": "Būvdarbi",
+    "contract_duration": "730 Dienas",
+    "meeting_date": "",
+    "iub_link": "",
+    "first_seen": "2026-12-23 20:57"
+  },
+  "188549": {
+    "id": 188549,
+    "title": "Būvprojekta izstrāde 3D BIM vidē ēkas, Jēkaba ielā 11, Rīgā atjaunošanai un pielāgošanai Latvijas Republikas Saeimas vajadzībām",
+    "organization": "\"Valsts nekustamie īpašumi\" VAS",
+    "organization_reg_no": "40003294758",
+    "identification_number": "VNĪ 2026/7/2-7/AK-87",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188549",
+    "published": "2026-12-23",
+    "deadline": "",
+    "is_publication_only": true,
+    "found_by": [
+      "Būvprojekta izstrāde"
+    ],
+    "cpv_main": "71000000-8 Arhitektūras, būvniecības, inženiertehniskie un pārbaudes pakalpojumi.",
+    "place": "-, -",
+    "procedure": "Apspriede ar piegādātājiem",
+    "object_type": "Pakalpojums",
+    "contract_duration": "",
+    "meeting_date": "",
+    "iub_link": "",
+    "first_seen": "2026-12-23 20:57"
   }
 }
