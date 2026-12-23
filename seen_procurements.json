@@ -1476,5 +1476,72 @@
     "meeting_date": "",
     "iub_link": "",
     "first_seen": "2026-12-22 21:07"
+  },
+  "184122": {
+    "id": 184122,
+    "title": "Tematiskā plānojuma “Sauriešu ģipša karjera mākslīgo ūdenstilpju un piegulošo teritoriju attīstība” izstrāde",
+    "organization": "Ropažu novada pašvaldība",
+    "organization_reg_no": "90000067986",
+    "identification_number": "RNP 2026/123",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/184122",
+    "published": "2026-12-23",
+    "deadline": "2027-01-15 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "71400000-2 Pilsētplānošanas un ainavu arhitektūras pakalpojumi",
+    "place": "Ropažu novads, LV-2130",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "8 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/2f776b98-6c47-4291-a500-0648c095c6d1",
+    "first_seen": "2026-12-23 13:22"
+  },
+  "188170": {
+    "id": 188170,
+    "title": "Būvniecības ieceres dokumentācijas izstrāde un autoruzraudzība objektam “Mājokļu vides pieejamības nodrošināšana Jūrmalas ielā 11, Liepājā”",
+    "organization": "Liepājas valstspilsētas pašvaldība",
+    "organization_reg_no": "40900016437",
+    "identification_number": "LVP 2026/204",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188170",
+    "published": "2026-12-23",
+    "deadline": "2027-01-22 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "Būvniecības ieceres dokumentācija"
+    ],
+    "cpv_main": "71000000-8 Arhitektūras, būvniecības, inženiertehniskie un pārbaudes pakalpojumi.",
+    "place": "Liepāja -, LV-3416",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "4 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/6fac177e-0304-4d76-a45b-ae5c821b2fd6",
+    "first_seen": "2026-12-23 13:22"
+  },
+  "185807": {
+    "id": 185807,
+    "title": "Būvprojekta izstrāde un autoruzraudzība dzīvnieku patversmes būvdarbiem Kauguru pagastā, Valmieras novadā",
+    "organization": "Valmieras novada pašvaldība",
+    "organization_reg_no": "90000043403",
+    "identification_number": "VNP 2026/140AK",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/185807",
+    "published": "2026-12-23",
+    "deadline": "2027-01-25 09:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Būvprojekta izstrāde"
+    ],
+    "cpv_main": "71240000-2 Arhitektūras, inženiertehniskie un plānošanas pakalpojumi",
+    "place": "Valmieras novads, Kauguru pagasts -, -",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "9 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/3e218eb3-b1e8-46e4-aca1-b9002505ca70",
+    "first_seen": "2026-12-23 13:22"
   }
 }
