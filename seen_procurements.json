@@ -1609,5 +1609,117 @@
     "meeting_date": "",
     "iub_link": "",
     "first_seen": "2026-12-23 20:57"
+  },
+  "187499": {
+    "id": 187499,
+    "title": "Būvprojekta izstrāde un autoruzraudzība “Apgaismota gājēju un velosipēdistu celiņa izbūve Rīgas ielā, Smiltenē, Smiltenes novadā”",
+    "organization": "Smiltenes novada pašvaldība",
+    "organization_reg_no": "90009067337",
+    "identification_number": "SNP/2026/95/AK",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/187499",
+    "published": "2026-12-24",
+    "deadline": "2027-01-12 10:30",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Būvprojekta izstrāde"
+    ],
+    "cpv_main": "71242000-6 Projekts un projektēšanas sagatavošana, tāmēšana",
+    "place": "Rīgas iela, Smiltene, Smiltenes novads, LV-4729",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "6 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/eaac66eb-8ad5-4ccf-a520-87796cceb5a5",
+    "first_seen": "2026-12-24 13:20"
+  },
+  "188201": {
+    "id": 188201,
+    "title": "Būvniecības ieceres dokumentācijas izstrāde un autoruzraudzība objektam “Būvju (divu dzīvojamo ēku) konservācija Zāļu ielā 2, Liepājā”",
+    "organization": "Liepājas valstspilsētas pašvaldība",
+    "organization_reg_no": "40900016437",
+    "identification_number": "LVP 2026/202",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188201",
+    "published": "2026-12-24",
+    "deadline": "2027-01-22 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "Būvniecības ieceres dokumentācija"
+    ],
+    "cpv_main": "71000000-8 Arhitektūras, būvniecības, inženiertehniskie un pārbaudes pakalpojumi.",
+    "place": "Liepāja -, LV-3401",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "4 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/67e62cab-daa1-4987-84ba-4d627e510c16",
+    "first_seen": "2026-12-24 13:20"
+  },
+  "188381": {
+    "id": 188381,
+    "title": "Būvniecības ieceres dokumentācijas izstrāde un autoruzraudzība Ropažu novada pašvaldības ielu un gājēju celiņu infrastruktūras objektiem, 2.kārta",
+    "organization": "Ropažu novada pašvaldība",
+    "organization_reg_no": "90000067986",
+    "identification_number": "RNP 2026/158",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188381",
+    "published": "2026-12-24",
+    "deadline": "2027-01-25 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Būvniecības ieceres dokumentācija"
+    ],
+    "cpv_main": "71242000-6 Projekts un projektēšanas sagatavošana, tāmēšana",
+    "place": "Ropažu novads, LV-2130",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "5 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/d57814ba-f91a-412e-81ca-6650314a1b9f",
+    "first_seen": "2026-12-24 13:20"
+  },
+  "188431": {
+    "id": 188431,
+    "title": "Būvniecības ieceres dokumentācijas izstrāde patvaļīgās būvniecības seku novēršanai Augšdaugavas novada pašvaldības ēkās",
+    "organization": "Augšdaugavas novada pašvaldības Centrālā pārvalde",
+    "organization_reg_no": "90009117568",
+    "identification_number": "ANPCP 2026/85",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188431",
+    "published": "2026-12-24",
+    "deadline": "2027-01-25 11:00",
+    "is_publication_only": false,
+    "found_by": [
+      "Būvniecības ieceres dokumentācija"
+    ],
+    "cpv_main": "71000000-8 Arhitektūras, būvniecības, inženiertehniskie un pārbaudes pakalpojumi.",
+    "place": "Augšdaugavas novads, Bebrene Tehnikums, LV-5439",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "4 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/68c4e3f5-b411-41c8-90bf-b6ae6beedaf1",
+    "first_seen": "2026-12-24 13:20"
+  },
+  "188463": {
+    "id": 188463,
+    "title": "\"Būvizstrādājumu piegāde būvprojekta \"Maģistrālo siltumtīklu pārbūve no SC-3 Mendeļejeva ielā 13A līdz kamerai 7K-1A, 9K-5 un līdz 8K-2, Daugavpilī\" realizācijai\"",
+    "organization": "\"Daugavpils siltumtīkli\" SIA",
+    "organization_reg_no": "41503002945",
+    "identification_number": "DS/2026/4",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188463",
+    "published": "2026-12-24",
+    "deadline": "2027-01-29 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "Būvprojekta izstrāde"
+    ],
+    "cpv_main": "44160000-9 Cauruļvadi, cauruļvadu līnijas, caurules, apvalki, un saistīti izstrādājumi",
+    "place": "Daugavpils, Mendeļejeva iela 13A, LV-5410",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Piegāde",
+    "contract_duration": "",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/ae15034f-e887-4386-9716-001671688e52",
+    "first_seen": "2026-12-24 13:20"
   }
 }
