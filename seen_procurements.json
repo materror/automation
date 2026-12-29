@@ -1788,5 +1788,49 @@
     "meeting_date": "",
     "iub_link": "https://eformsb.pvs.iub.gov.lv/show/ffe40799-a3b5-47ff-b0d6-f09ee92d2812",
     "first_seen": "2026-12-29 14:17"
+  },
+  "184248": {
+    "id": 184248,
+    "title": "Rīgas valstspilsētas pašvaldības policijas Drošības uz ūdens pārvaldes ēkas ar angāriem Emmas ielā 2, Rīgā, būvprojekta izstrāde, būvdarbi un autoruzraudzība",
+    "organization": "RD iestāde: RĪGAS DOMES ĪPAŠUMA DEPARTAMENTS. RD iestādes kods: 214",
+    "organization_reg_no": "90011524360",
+    "identification_number": "RDĪD 2026/80",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/184248",
+    "published": "2026-12-29",
+    "deadline": "2027-01-19 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "Būvprojekta izstrāde"
+    ],
+    "cpv_main": "45000000-7 Celtniecības darbi.",
+    "place": "Rīga, Emmas iela 2, LV-1015",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Būvdarbi",
+    "contract_duration": "23 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/29ca27e5-a175-486d-b9fd-a3956b561b39",
+    "first_seen": "2026-12-30 00:09"
+  },
+  "188707": {
+    "id": 188707,
+    "title": "Ventilācijas un kondicionēšanas sistēmas projekta izstrāde un izbūve",
+    "organization": "Latvijas Universitātes aģentūra \"Latvijas Universitātes Rīgas 1.medicīnas koledža\"",
+    "organization_reg_no": "90000022308",
+    "identification_number": "RPMK 2026/10",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188707",
+    "published": "2026-12-29",
+    "deadline": "2027-01-20 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "45331210-1 Ventilācijas ierīkošana",
+    "place": "Rīga, Tomsona iela 37, LV-1013",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Būvdarbi",
+    "contract_duration": "3 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/03af9585-9203-4011-983b-c1dbc0d799ad",
+    "first_seen": "2026-12-30 00:09"
   }
 }

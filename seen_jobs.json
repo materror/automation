@@ -790,5 +790,29 @@
     "location": "Riga, Latvia",
     "url": "https://lv.linkedin.com/jobs/view/legal-ai-automation-engineer-at-sorainen-4504796109",
     "salary": ""
+  },
+  "cfb9cac99c1d1d72": {
+    "source": "CV.lv",
+    "title": "DevOps Engineer",
+    "company": "",
+    "location": "Rīga / Remote / Hybrid",
+    "url": "https://www.cv.lv/vacancy/1694997/wandoo-finance-sia/devops-engineer",
+    "salary": ""
+  },
+  "c208e7449cb09063": {
+    "source": "LinkedIn",
+    "title": "Senior Backend Engineer (Python & Kafka) - Remote Work",
+    "company": "BairesDev",
+    "location": "Riga, Latvia",
+    "url": "https://lv.linkedin.com/jobs/view/senior-backend-engineer-python-kafka-remote-work-at-bairesdev-4506247232",
+    "salary": ""
+  },
+  "d83df0e004faf831": {
+    "source": "LinkedIn",
+    "title": "Robotics Software Developer.",
+    "company": "Aerones",
+    "location": "Riga, Riga, Latvia",
+    "url": "https://lv.linkedin.com/jobs/view/robotics-software-developer-at-aerones-4506244673",
+    "salary": ""
   }
 }
