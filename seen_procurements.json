@@ -1743,5 +1743,50 @@
     "meeting_date": "",
     "iub_link": "https://eformsb.pvs.iub.gov.lv/show/d794f7b4-5b79-48f5-a87d-923f47579ec6",
     "first_seen": "2026-12-29 04:54"
+  },
+  "188400": {
+    "id": 188400,
+    "title": "Būvniecības ieceres dokumentācijas izstrāde un autoruzraudzības pakalpojumu sniegšana Rīgas ielā 31, Ventspilī",
+    "organization": "Ventspils valstspilsētas pašvaldības iestāde \"Ventspils Komunālā pārvalde\"",
+    "organization_reg_no": "90000088935",
+    "identification_number": "VKP 2026/081A",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188400",
+    "published": "2026-12-29",
+    "deadline": "2027-01-21 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "Būvniecības ieceres dokumentācija"
+    ],
+    "cpv_main": "71000000-8 Arhitektūras, būvniecības, inženiertehniskie un pārbaudes pakalpojumi.",
+    "place": "Ventspils, Rīgas iela 31, LV-3601",
+    "procedure": "Mazie iepirkumi",
+    "object_type": "Pakalpojums",
+    "contract_duration": "13 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/2a986cf2-507e-4ad6-8f58-c1d4b14d4183",
+    "first_seen": "2026-12-29 14:17"
+  },
+  "188422": {
+    "id": 188422,
+    "title": "Būvniecības ieceres dokumentācijas izstrāde, būvdarbi un autoruzraudzība pašvaldības ceļa Ropaži-Bajārkrogs (P4-Zanes) posma (Pietēnupes caurteka) atjaunošanai",
+    "organization": "Ropažu novada pašvaldība",
+    "organization_reg_no": "90000067986",
+    "identification_number": "RNP 2026/159",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188422",
+    "published": "2026-12-29",
+    "deadline": "2027-01-28 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Būvniecības ieceres dokumentācija"
+    ],
+    "cpv_main": "45233120-6 Ceļu būvdarbi",
+    "place": "Ropažu novads, Ropažu pagasts, Bajārkrogs -, -",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Būvdarbi",
+    "contract_duration": "6 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/ffe40799-a3b5-47ff-b0d6-f09ee92d2812",
+    "first_seen": "2026-12-29 14:17"
   }
 }
