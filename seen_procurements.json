@@ -1721,5 +1721,27 @@
     "meeting_date": "",
     "iub_link": "https://eformsb.pvs.iub.gov.lv/show/ae15034f-e887-4386-9716-001671688e52",
     "first_seen": "2026-12-24 13:20"
+  },
+  "188564": {
+    "id": 188564,
+    "title": "Dienesta viesnīcas Raiņa ielā 9, Rēzeknē pārbūves darbu būvuzraudzība",
+    "organization": "Mākslu izglītības kompetences centrs \"Latgales Mūzikas un mākslas vidusskola\"",
+    "organization_reg_no": "40900040227",
+    "identification_number": "LMMV 2026/9",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188564",
+    "published": "2026-12-28",
+    "deadline": "2027-02-01 12:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "71520000-9 Celtniecības uzraudzības pakalpojumi",
+    "place": "Rēzekne, Raiņa iela 9, LV-4601",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "546 Dienas",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/d794f7b4-5b79-48f5-a87d-923f47579ec6",
+    "first_seen": "2026-12-29 04:54"
   }
 }
