@@ -1832,5 +1832,95 @@
     "meeting_date": "",
     "iub_link": "https://eformsb.pvs.iub.gov.lv/show/03af9585-9203-4011-983b-c1dbc0d799ad",
     "first_seen": "2026-12-30 00:09"
+  },
+  "188639": {
+    "id": 188639,
+    "title": "Būvniecības ieceres dokumentācijas (paskaidrojuma raksta) izstrāde un autoruzraudzība būvdarbu laikā publiski pieejama 30 kW līdzstrāvas (DC) elektromobiļu uzlādes punkta un 30 kW saules elektrostacij",
+    "organization": "Limbažu novada pašvaldība",
+    "organization_reg_no": "90009114631",
+    "identification_number": "LNP 2026/193",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188639",
+    "published": "2026-12-30",
+    "deadline": "2027-01-28 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "Būvniecības ieceres dokumentācija"
+    ],
+    "cpv_main": "71320000-7 Inženiertehniskās projektēšanas pakalpojumi",
+    "place": "Rīgas iela 16, Limbaži, Limbažu novads -, 4001",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "9 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/bf6bf1ac-0e1c-46b2-a90b-0855f77be19d",
+    "first_seen": "2026-12-30 07:57"
+  },
+  "188619": {
+    "id": 188619,
+    "title": "Moduļu tipa ēku noma pašvaldības policijas, kopienu centru un skolas ēdnīcas funkciju nodrošināšanai",
+    "organization": "Ropažu novada pašvaldība",
+    "organization_reg_no": "90000067986",
+    "identification_number": "RNP 2026/106",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188619",
+    "published": "2026-12-30",
+    "deadline": "2027-01-28 11:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "70310000-7 Ēku nomas vai pārdošanas pakalpojumi",
+    "place": "Ropažu novads, LV-2130",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "60 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/22009390-31ec-4637-9358-b34c6d8f8b6d",
+    "first_seen": "2026-12-30 07:57"
+  },
+  "188681": {
+    "id": 188681,
+    "title": "Gājēju tilta būvniecība Sunīšos, Upesciems, Garkalnes pagasts, Ropažu novads (būvniecības ieceres dokumentācijas izstrāde, autoruzraudzība un tilta 1. kārtas būvniecība)",
+    "organization": "Ropažu novada pašvaldība",
+    "organization_reg_no": "90000067986",
+    "identification_number": "RNP 2026/138",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188681",
+    "published": "2026-12-30",
+    "deadline": "2027-01-29 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Būvniecības ieceres dokumentācija"
+    ],
+    "cpv_main": "45221113-7 Gājēju tilta celtniecības darbi",
+    "place": "Garkalnes pagasts, Ropažu novads, LV-2137",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Būvdarbi",
+    "contract_duration": "11 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/483999ed-e390-415d-9b89-7eba22290f31",
+    "first_seen": "2026-12-30 07:57"
+  },
+  "187451": {
+    "id": 187451,
+    "title": "Būvprojekta izstrāde un autoruzraudzība “Sporta halles jumta pārbūve”",
+    "organization": "Smiltenes novada pašvaldība",
+    "organization_reg_no": "90009067337",
+    "identification_number": "SNP/2026/94/AK",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/187451",
+    "published": "2026-12-30",
+    "deadline": "2027-01-29 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Būvprojekta izstrāde"
+    ],
+    "cpv_main": "71242000-6 Projekts un projektēšanas sagatavošana, tāmēšana",
+    "place": "Gaujas iela 1, Smiltene, Smiltenes novads, 4729",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "5 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/80791a66-2168-4774-a87b-2efc97a3f1cb",
+    "first_seen": "2026-12-30 07:57"
   }
 }
