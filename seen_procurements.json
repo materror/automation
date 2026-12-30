@@ -1922,5 +1922,73 @@
     "meeting_date": "",
     "iub_link": "https://eformsb.pvs.iub.gov.lv/show/80791a66-2168-4774-a87b-2efc97a3f1cb",
     "first_seen": "2026-12-30 07:57"
+  },
+  "187299": {
+    "id": 187299,
+    "title": "Cēsu 1. pamatskolas sporta zāles daudzfunkcionālas izmantošanas un akustikas risinājumu projektēšana un būvdarbi Gaujas ielā 17, Cēsīs, Cēsu novadā",
+    "organization": "Cēsu novada pašvaldība",
+    "organization_reg_no": "90000031048",
+    "identification_number": "CNP 2026/133",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/187299",
+    "published": "2026-12-30",
+    "deadline": "2027-01-19 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Projektēšana"
+    ],
+    "cpv_main": "45210000-2 Ēku celtniecības darbi",
+    "place": "Cēsu, Gaujas iela 17, 4101",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Būvdarbi",
+    "contract_duration": "7 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/2230734f-834d-46ed-bb11-54401238626e",
+    "first_seen": "2026-12-31 00:05"
+  },
+  "188715": {
+    "id": 188715,
+    "title": "Ventspils valstspilsētas pašvaldības un Ventspils novada pašvaldības kopīgās attīstības programmas 2028.–2034. gadam izstrāde",
+    "organization": "Ventspils valstspilsētas pašvaldības iestāde \"Ventspils domes administrācija\"",
+    "organization_reg_no": "90000051970",
+    "identification_number": "VDA 2026/16",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188715",
+    "published": "2026-12-30",
+    "deadline": "2027-01-21 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi"
+    ],
+    "cpv_main": "71410000-5 Pilsētplānošanas pakalpojumi",
+    "place": "Ventspils, 3601",
+    "procedure": "Mazie iepirkumi",
+    "object_type": "Pakalpojums",
+    "contract_duration": "",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/fbe8cf0b-0b2d-49fb-af53-2ea4433fdf06",
+    "first_seen": "2026-12-31 00:05"
+  },
+  "188768": {
+    "id": 188768,
+    "title": "Sporta iela posmā no Lapeņu ielas līdz Ganību dambim būvprojekta izstrāde un autoruzraudzība",
+    "organization": "RD iestāde: Rīgas valstspilsētas pašvaldības Centrālās administrācijas Iepirkumu pārvalde. RD iestādes kods: 1514",
+    "organization_reg_no": "90011524360",
+    "identification_number": "CAIP 2026/83ap",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188768",
+    "published": "2026-12-30",
+    "deadline": "",
+    "is_publication_only": true,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Būvprojekta izstrāde"
+    ],
+    "cpv_main": "71322000-1 Inženiertehniskās projektēšanas pakalpojumi inženiertehniskajām būvēm",
+    "place": "",
+    "procedure": "Apspriede ar piegādātājiem",
+    "object_type": "Pakalpojums",
+    "contract_duration": "",
+    "meeting_date": "",
+    "iub_link": "",
+    "first_seen": "2026-12-31 00:05"
   }
 }
