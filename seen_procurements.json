@@ -1990,5 +1990,51 @@
     "meeting_date": "",
     "iub_link": "",
     "first_seen": "2026-12-31 00:05"
+  },
+  "188593": {
+    "id": 188593,
+    "title": "Pretplūdu aizsargbūves (aizsargdambja) izbūves Jēkabpils pilsētā projektēšana un autoruzraudzība",
+    "organization": "Jēkabpils novada pašvaldība",
+    "organization_reg_no": "90000024205",
+    "identification_number": "JNP 2026/155",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188593",
+    "published": "2026-12-31",
+    "deadline": "2027-02-01 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Projektēšana"
+    ],
+    "cpv_main": "71242000-6 Projekts un projektēšanas sagatavošana, tāmēšana",
+    "place": "Jēkabpils novads, Jēkabpils -, -",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "9 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/7427b2a0-ce22-4e5e-bc48-31e2468b87c7",
+    "first_seen": "2026-12-31 08:07"
+  },
+  "188755": {
+    "id": 188755,
+    "title": "Slokas NAI pārbūve.Būvprojekta izstrāde un būvdarbi",
+    "organization": "\"Jūrmalas ūdens\" SIA",
+    "organization_reg_no": "40003275333",
+    "identification_number": "JŪ 2026/09 INV",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188755",
+    "published": "2026-12-31",
+    "deadline": "2027-02-09 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "CPV: arhitektūras/projektēšanas pakalpojumi",
+      "Būvprojekta izstrāde"
+    ],
+    "cpv_main": "45252000-8 Notekūdeņu attīrīšanas iekārtu, citu attīrīšanas iekārtu un atkritumu dedzināšanas iekārtu celtniecības darbi",
+    "place": "Jūrmala, Mežmalas iela 41, LV-2011",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Būvdarbi",
+    "contract_duration": "23 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/138aee86-e407-44a9-ac12-5364cdee0c13",
+    "first_seen": "2026-12-31 08:07"
   }
 }
