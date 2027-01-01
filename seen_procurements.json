@@ -2036,5 +2036,28 @@
     "meeting_date": "",
     "iub_link": "https://eformsb.pvs.iub.gov.lv/show/138aee86-e407-44a9-ac12-5364cdee0c13",
     "first_seen": "2026-12-31 08:07"
+  },
+  "188759": {
+    "id": 188759,
+    "title": "Par kultūrvēsturiskās izpētes un kultūrvēsturiskās inventarizācijas veikšanu, būvniecības ieceres dokumentācijas izstrādi (un autoruzraudzību) un skiču, shēmu un projektēšanas uzdevumu izstrādi",
+    "organization": "\"Valsts nekustamie īpašumi\" VAS",
+    "organization_reg_no": "40003294758",
+    "identification_number": "VNĪ 2026/7/2-9/AK-86",
+    "url": "https://www.eis.gov.lv/EKEIS/Supplier/ViewProcurement/188759",
+    "published": "2027-01-01",
+    "deadline": "2027-02-01 10:00",
+    "is_publication_only": false,
+    "found_by": [
+      "Projektēšana",
+      "Būvniecības ieceres dokumentācija"
+    ],
+    "cpv_main": "71000000-8 Arhitektūras, būvniecības, inženiertehniskie un pārbaudes pakalpojumi.",
+    "place": "-, -",
+    "procedure": "Atklāts konkurss",
+    "object_type": "Pakalpojums",
+    "contract_duration": "48 Mēneši",
+    "meeting_date": "",
+    "iub_link": "https://eformsb.pvs.iub.gov.lv/show/af7e7592-69f1-4975-afcd-dc85abf70cbc",
+    "first_seen": "2027-01-02 00:13"
   }
 }
